@@ -1,0 +1,31 @@
+{
+  "name": "simple-mcp-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "mcp": "node mcp-server.js",
+    "inspector": "npx @modelcontextprotocol/inspector node mcp-server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sohv/simple-mcp-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sohv/simple-mcp-server/issues"
+  },
+  "homepage": "https://github.com/sohv/simple-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.17.2"
+  }
+}

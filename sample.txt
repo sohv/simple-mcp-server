@@ -1,0 +1,5 @@
+Hello world
+We'll reach AGI soon
+MCP server test line
+Keyword search works
+Meta works on AGI

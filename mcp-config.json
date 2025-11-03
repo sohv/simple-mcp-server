@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "keyword-search": {
+      "command": "node",
+      "args": ["mcp-server.js"],
+      "cwd": "."
+    }
+  }
+}
